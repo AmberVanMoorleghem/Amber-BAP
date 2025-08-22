@@ -1,0 +1,122 @@
+{
+  "time_horizon": {
+    "start_date": "2010-01-01",
+    "end_date": "2024-12-31",
+    "granularity": "daily"
+  },
+  "wards": {
+    "geriatrics": {
+      "beds_total": 40,
+      "occupancy_baseline": 0.82,
+      "waste_baseline": 0.22,
+      "meals_per_patient": 3.0
+    },
+    "cardiology": {
+      "beds_total": 50,
+      "occupancy_baseline": 0.88,
+      "waste_baseline": 0.3,
+      "meals_per_patient": 3.0
+    },
+    "pediatrics": {
+      "beds_total": 35,
+      "occupancy_baseline": 0.8,
+      "waste_baseline": 0.3,
+      "meals_per_patient": 3.2
+    }
+  },
+  "seasonality": {
+    "winter_multiplier": {
+      "value": 1.08,
+      "months": [
+        12,
+        1,
+        2
+      ]
+    },
+    "summer_multiplier": {
+      "value": 0.95,
+      "months": [
+        6,
+        7,
+        8
+      ]
+    }
+  },
+  "day_of_week_effects": {
+    "weekend_multiplier": {
+      "value": 0.98,
+      "days": [
+        5,
+        6
+      ]
+    }
+  },
+  "holidays": {
+    "special_days": {
+      "2010-12-25": {
+        "meals_multiplier": 1.05
+      },
+      "2011-12-25": {
+        "meals_multiplier": 1.05
+      },
+      "2012-12-25": {
+        "meals_multiplier": 1.05
+      },
+      "2013-12-25": {
+        "meals_multiplier": 1.05
+      },
+      "2014-12-25": {
+        "meals_multiplier": 1.05
+      },
+      "2015-12-25": {
+        "meals_multiplier": 1.05
+      },
+      "2016-12-25": {
+        "meals_multiplier": 1.05
+      },
+      "2017-12-25": {
+        "meals_multiplier": 1.05
+      },
+      "2018-12-25": {
+        "meals_multiplier": 1.05
+      },
+      "2019-12-25": {
+        "meals_multiplier": 1.05
+      },
+      "2020-12-25": {
+        "meals_multiplier": 1.05
+      },
+      "2021-12-25": {
+        "meals_multiplier": 1.05
+      },
+      "2022-12-25": {
+        "meals_multiplier": 1.05
+      },
+      "2023-12-25": {
+        "meals_multiplier": 1.05
+      },
+      "2024-12-25": {
+        "meals_multiplier": 1.05
+      }
+    }
+  },
+  "trend": {
+    "occupancy_trend_per_year": 0.005
+  },
+  "noise": {
+    "occupancy_sd": 0.05,
+    "waste_sd": 0.03,
+    "outbreak_probability": 0.0075,
+    "outbreak_duration_days": [
+      5,
+      21
+    ],
+    "outbreak_occupancy_boost": 1.12
+  },
+  "bounds": {
+    "min_occupancy": 0.55,
+    "max_occupancy": 0.98,
+    "min_waste": 0.05,
+    "max_waste": 0.4
+  }
+}

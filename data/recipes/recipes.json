@@ -1,0 +1,71 @@
+{
+  "spaghetti_bolognese": {
+    "ingredients": {
+      "spaghetti_pasta_g": 100,
+      "minced_beef_g": 150,
+      "tomato_passata_g": 120,
+      "onion_g": 30,
+      "carrot_g": 30,
+      "olive_oil_ml": 10,
+      "cheese_grated_g": 10
+    }
+  },
+  "chicken_curry_rice": {
+    "ingredients": {
+      "basmati_rice_g": 90,
+      "chicken_breast_g": 160,
+      "coconut_milk_ml": 120,
+      "curry_paste_g": 25,
+      "onion_g": 30,
+      "bell_pepper_g": 40,
+      "oil_ml": 10
+    }
+  },
+  "beef_stew_potatoes": {
+    "ingredients": {
+      "beef_g": 180,
+      "potatoes_g": 250,
+      "carrot_g": 40,
+      "onion_g": 30,
+      "celery_g": 20,
+      "stock_ml": 150
+    }
+  },
+  "baked_fish_veg": {
+    "ingredients": {
+      "white_fish_fillet_g": 170,
+      "potatoes_g": 220,
+      "broccoli_g": 120,
+      "lemon_g": 10,
+      "oil_ml": 10
+    }
+  },
+  "veg_pasta_arrabbiata": {
+    "ingredients": {
+      "penne_pasta_g": 100,
+      "tomato_passata_g": 140,
+      "zucchini_g": 60,
+      "eggplant_g": 60,
+      "onion_g": 30,
+      "oil_ml": 10
+    }
+  },
+  "chili_con_carne_rice": {
+    "ingredients": {
+      "basmati_rice_g": 90,
+      "minced_beef_g": 150,
+      "kidney_beans_g": 90,
+      "tomato_passata_g": 120,
+      "onion_g": 30,
+      "bell_pepper_g": 40,
+      "oil_ml": 10
+    }
+  },
+  "soup_bread_cheese": {
+    "ingredients": {
+      "vegetable_soup_ml": 350,
+      "bread_g": 100,
+      "cheese_slice_g": 25
+    }
+  }
+}

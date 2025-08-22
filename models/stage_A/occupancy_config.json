@@ -1,0 +1,20 @@
+{
+  "input_csv": "../../data/results/hospital_meals_config_with_occu.csv",
+  "date_col": "date",
+  "ward_col": "ward",
+  "occupancy_col": "occupancy_rate",
+  "beds_col": "beds_total",
+  "valid_start": "2022-01-03",
+  "test_start": "2023-01-02",
+  "lags": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "roll_windows": [
+    4,
+    8
+  ],
+  "out_dir": "occ_models"
+}

@@ -1,0 +1,18 @@
+{
+  "weekly_input": "../stage_A/occ_models/weekly_occupancy.csv",
+  "generator_daily_csv": "../../data/results/hospital_meals_config_with_occu.csv",
+  "out_dir": "meals_models",
+  "lags": [
+    1,
+    2
+  ],
+  "roll_windows": [
+    4,
+    8,
+    12
+  ],
+  "splits": {
+    "valid_start": "2022-01-03",
+    "test_start": "2023-01-02"
+  }
+}
